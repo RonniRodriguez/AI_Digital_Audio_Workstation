@@ -1,0 +1,34 @@
+[
+  {
+    "filename": "metro_drums_real.wav",
+    "producer": "metro",
+    "stemType": "drums",
+    "duration": 4,
+    "bpm": 140,
+    "key": "A minor"
+  },
+  {
+    "filename": "metro_808_real.wav",
+    "producer": "metro",
+    "stemType": "bass",
+    "duration": 4,
+    "bpm": 140,
+    "key": "A minor"
+  },
+  {
+    "filename": "metro_pad_real.wav",
+    "producer": "metro",
+    "stemType": "synths",
+    "duration": 4,
+    "bpm": 140,
+    "key": "A minor"
+  },
+  {
+    "filename": "metro_full_beat_real.wav",
+    "producer": "metro",
+    "stemType": "full",
+    "duration": 4,
+    "bpm": 140,
+    "key": "A minor"
+  }
+]
